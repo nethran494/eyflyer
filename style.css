@@ -1,0 +1,29 @@
+/* tagename*/
+h1{
+    background-color: aqua;
+    color: black;
+    padding: 10px;            
+
+}
+
+/* id selector*/
+#head{
+    background-color: black;
+    color: azure;
+    padding: 10px;
+}
+
+.item{
+    background-color: cadetblue;
+    color: black;
+    padding: 10px;
+
+}
+nav,div,section,#head{
+    background-color: crimson;
+    color: aqua;
+    height: 200px;
+}
+*{
+    background-color: ;
+}

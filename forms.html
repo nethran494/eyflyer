@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <form action="">
+            <fieldset>
+                <!--VALIDATION 1.min 2.max. 3. minlength 4. maxlength 5. readonly -->
+                <legend>Basic  info</legend>
+                <label for="name">User_name:</label>
+                <input type="text"  minlength="3" maxlength="14" placeholder="Enter a Name" readonly value="Rakesh" ><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password"  placeholder="Password" required> <br><br>
+
+                <label for="Dob">DOB</label>
+                <input type="Date" ><br><br>
+
+                <label for="Age">Age</label>
+                <input type="number" min="18" max="35" required placeholder="Age...."><br><br>
+                
+                <label for="time">Time</label>
+                <input type="time" ><br><br>
+                <!--attribute type as range include min and max and also step in while increment by use step by step-->
+                <label for="User_exp">User Experence</label>
+                <input type="range" min="0" max="5" step="0.5" name="User_exp"><br><br>
+                <!--dissabled attribute  will not send to to backend -->
+                <!--readonly to send to server-->
+                <label for="HEIGTH">HEIGHT</label>
+                <input type="text" disabled value="3.4" name="HEIGTH"><br><br>
+                <label for="">Gender:</label>
+
+                <input type="radio" name="gender" value="Male">
+                <label for="">Male</label>
+                <input type="radio" name="gender" value="Female">
+                <label for="">Female</label>
+                <input type="radio" name="gender" value="Others">
+                <label for="">Others</label>
+
+                <input type="radio"><br><br>
+
+                <label for="">Batch</label>
+                <select>
+                    <option value="" disabled selected>select</option>
+
+                    <option value="">CSE</option>
+                    <option value="">ISE</option>
+                    <option value="">AI/ML</option>
+                    <option value="">Mech</option>
+                </select><br><br>
+                <button>Submit</button>
+            </fieldset>
+        </form>
+</body>
+</html>
